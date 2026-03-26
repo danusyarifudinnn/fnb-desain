@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Nasi Goreng Spesial",
+    "price": 25000,
+    "image": "/images/nasi-goreng.png",
+    "isBestSeller": true,
+    "category": "Makanan"
+  },
+  {
+    "id": 2,
+    "name": "Ayam Bakar Madu",
+    "price": 30000,
+    "image": "/images/ayam-bakar.png",
+    "isBestSeller": true,
+    "category": "Makanan"
+  },
+  {
+    "id": 3,
+    "name": "Mie Goreng Jawa",
+    "price": 22000,
+    "image": "/images/mie-goreng.png",
+    "isBestSeller": false,
+    "category": "Makanan"
+  },
+  {
+    "id": 4,
+    "name": "Sate Ayam",
+    "price": 28000,
+    "image": "/images/hero.png",
+    "isBestSeller": true,
+    "category": "Makanan"
+  },
+  {
+    "id": 5,
+    "name": "Es Teh Manis",
+    "price": 5000,
+    "image": "/images/es-teh.png",
+    "isBestSeller": false,
+    "category": "Minuman"
+  },
+  {
+    "id": 6,
+    "name": "Es Jeruk Segar",
+    "price": 7000,
+    "image": "/images/es-jeruk.png",
+    "isBestSeller": false,
+    "category": "Minuman"
+  }
+]
